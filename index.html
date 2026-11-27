@@ -310,168 +310,120 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Ne
     <h2>🎯 실시간 IPO 분석</h2>
     <p>현재 수요예측 진행 중인 종목 AI 분석</p>
     <div class="meta-row">
-      <div class="meta-item"><div class="meta-l">분석 기준일</div><div class="meta-v">2026년 11월 20일 오전 10시</div></div>
-      <div class="meta-item"><div class="meta-l">다음 업데이트</div><div class="meta-v">2026년 11월 23일 오전 10시</div></div>
-      <div class="meta-item"><div class="meta-l">✨ 분석 완료</div><div class="meta-v">3개 종목</div></div>
+      <div class="meta-item"><div class="meta-l">분석 기준일</div><div class="meta-v">2026년 11월 27일 오전 10시</div></div>
+      <div class="meta-item"><div class="meta-l">다음 업데이트</div><div class="meta-v">2026년 11월 30일 오전 10시</div></div>
+      <div class="meta-item"><div class="meta-l">✨ 분석 완료</div><div class="meta-v">2개 종목</div></div>
     </div>
   </div>
 
   <div class="stocks fade">
 
     <div class="board-card">
-      <div class="board-title">📌 3종목 한눈에 보기 <span class="board-hint">종목을 누르면 상세 카드로 이동해요</span></div>
-      <div class="board-mkt">오늘 증시 분위기 <span class="mkt mkt-bear">bearish</span><span class="board-hint">3종목 분석값 평균 (bullish +1 · neutral 0 · bearish −1 → -1.00)</span></div>
+      <div class="board-title">📌 2종목 한눈에 보기 <span class="board-hint">종목을 누르면 상세 카드로 이동해요</span></div>
+      <div class="board-mkt">오늘 증시 분위기 <span class="mkt mkt-bear">bearish</span><span class="board-hint">2종목 분석값 평균 (bullish +1 · neutral 0 · bearish −1 → -1.00)</span></div>
       <div class="stk-ovw">
         <table class="stk-table">
           <thead><tr><th>종목</th><th>공모가 밴드</th><th>유통물량</th><th>결정</th><th>추천 EV</th><th>업종 동향</th></tr></thead>
-          <tbody><tr onclick="showStock('sp-card-anh')"><td class="nm">에이엔에이치스트럭쳐<span class="sec">무인기·방산 구조물</span></td><td>11,200~13,600원</td><td>29.49%</td><td><span class="dec-pill pill-orange">미확약참여 <span class="sub">미확약</span></span></td><td class="ev">미확약 +18.0</td><td><span class="mkt mkt-bull">긍정</span></td></tr><tr onclick="showStock('sp-card-enki')"><td class="nm">엔키화이트햇<span class="sec">AI 오펜시브 보안</span></td><td>13,000~16,500원</td><td>37.95%</td><td><span class="dec-pill pill-orange">미확약참여 <span class="sub">미확약</span></span></td><td class="ev">미확약 +15.0</td><td><span class="mkt mkt-bull">긍정</span></td></tr><tr onclick="showStock('sp-card-kmf')"><td class="nm">케이엠에프<span class="sec">기능성 식품소재</span></td><td>15,000~17,800원</td><td>38.31%</td><td><span class="dec-pill pill-green">확약참여 <span class="sub">15일</span></span></td><td class="ev">15일 +37.5</td><td><span class="mkt mkt-bull">긍정</span></td></tr></tbody>
+          <tbody><tr onclick="showStock('sp-card-mothers')"><td class="nm">마더스제약<span class="sec">완제 의약품·CMO</span></td><td>11,000~14,500원</td><td>46.53%</td><td><span class="dec-pill pill-orange">미확약참여 <span class="sub">미확약</span></span></td><td class="ev">미확약 +8.0</td><td><span class="mkt mkt-neutral">중립</span></td></tr><tr onclick="showStock('sp-card-innovo')"><td class="nm">이노보테라퓨틱스<span class="sec">AI 신약개발</span></td><td>20,000~24,000원</td><td>25.46%</td><td><span class="dec-pill pill-orange">미확약참여 <span class="sub">미확약</span></span></td><td class="ev">미확약 +8.0</td><td><span class="mkt mkt-neutral">중립</span></td></tr></tbody>
         </table>
       </div>
-      <div class="board-note">EV = 예상수익률 × 배정배율 · 확약참여 1종목(15일) / 미확약참여 2종목 · 전 종목 6개월 확약은 EV 마이너스</div>
+      <div class="board-note">EV = 예상수익률 × 배정배율 · 미확약참여 2종목 · 전 종목 6개월 확약은 EV 마이너스</div>
     </div>
 
-    <div class="stk-tabs"><button class="stk-tab on" data-p="sp-card-anh" onclick="showStock('sp-card-anh')"><span class="dot pill-orange"></span>에이엔에이치스트럭쳐</button><button class="stk-tab" data-p="sp-card-enki" onclick="showStock('sp-card-enki')"><span class="dot pill-orange"></span>엔키화이트햇</button><button class="stk-tab" data-p="sp-card-kmf" onclick="showStock('sp-card-kmf')"><span class="dot pill-green"></span>케이엠에프</button></div>
-    <div class="stk-panel" id="sp-card-anh">
-    <!-- ── 에이엔에이치스트럭쳐 ── -->
-    <div class="stock-card open" id="card-anh">
-      <div class="sc-header" onclick="toggleCard('card-anh')">
+    <div class="stk-tabs"><button class="stk-tab on" data-p="sp-card-mothers" onclick="showStock('sp-card-mothers')"><span class="dot pill-orange"></span>마더스제약</button><button class="stk-tab" data-p="sp-card-innovo" onclick="showStock('sp-card-innovo')"><span class="dot pill-orange"></span>이노보테라퓨틱스</button></div>
+    <div class="stk-panel" id="sp-card-mothers">
+    <!-- ── 마더스제약 ── -->
+    <div class="stock-card open" id="card-mothers">
+      <div class="sc-header" onclick="toggleCard('card-mothers')">
         <div class="sc-header-left"><div>
-            <div class="sc-name">에이엔에이치스트럭쳐</div>
-            <div class="sc-meta">코스닥 · 상장 예정일 2026년 12월 · 분석 2026-11-20 10:08</div>
+            <div class="sc-name">마더스제약</div>
+            <div class="sc-meta">코스닥 · 상장 예정일 2026년 12월 · 분석 2026-11-27 16:13</div>
         </div></div>
         <div class="dec-pill pill-orange">미확약참여 <span class="sub">미확약</span></div>
         <div class="expand-btn">▾</div>
       </div>
-      <div class="sc-summary"><div class="s-chip">공모가 <b>11,200~13,600원</b></div><div class="s-chip">추천확약 <b>미확약</b></div><div class="s-chip">유통비율 <b>29.49%</b></div><div class="s-chip">최대주주 <b>54.78%</b></div><div class="s-chip">미확약 EV <b>+18.0</b></div></div>
+      <div class="sc-summary"><div class="s-chip">공모가 <b>11,000~14,500원</b></div><div class="s-chip">추천확약 <b>미확약</b></div><div class="s-chip">유통비율 <b>46.53%</b></div><div class="s-chip">최대주주 <b>52.98%</b></div><div class="s-chip">미확약 EV <b>+8.0</b></div></div>
       <div class="sc-detail">
         <div class="detail-section">
           <div class="lockup-banner">
             <div class="lb-top">🎯 확약 전략 (EV 기반)</div>
             <div class="lb-main">추천 확약 기간 · 미확약</div>
-            <div class="lb-sub">수요예측 분위기 '보통(88.52%)', 적자 기업, 기술특례 확약률 8.4% 수준, bearish 증시 하에서 EV 최대값이 미확약(시초가 즉시 매도)에서 나오므로 확약 배율 이득이 하락 리스크를 상쇄하지 못함</div>
+            <div class="lb-sub">bearish 증시 + 46.5% 유통물량 + 최대주주 논란 거래로 상장 후 주가 하락 압력이 강해 EV가 미확약 이외 모든 구간에서 음수 또는 열위, 시초가 즉시 매도가 최선</div>
           </div>
         </div>
         <div class="detail-section">
           <div class="detail-title">확약 기간별 기대값 (EV)</div>
-          <div class="ev-rows"><div class="ev-row"><div class="ev-lbl best">⭐ 미확약</div><div class="ev-dots"><div class="d d-3"></div><div class="d d-3"></div><div class="d d-3"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-3">+18.0</div></div><div class="ev-row"><div class="ev-lbl">15일</div><div class="ev-dots"><div class="d d-3"></div><div class="d d-3"></div><div class="d d-3"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-3">+7.5</div></div><div class="ev-row"><div class="ev-lbl">1개월</div><div class="ev-dots"><div class="d d-2"></div><div class="d d-2"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-2">-10.0</div></div><div class="ev-row"><div class="ev-lbl">3개월</div><div class="ev-dots"><div class="d d-1"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-1">-45.0</div></div><div class="ev-row"><div class="ev-lbl">6개월</div><div class="ev-dots"><div class="d d-1"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-1">-100.0</div></div></div>
+          <div class="ev-rows"><div class="ev-row"><div class="ev-lbl best">⭐ 미확약</div><div class="ev-dots"><div class="d d-3"></div><div class="d d-3"></div><div class="d d-3"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-3">+8.0</div></div><div class="ev-row"><div class="ev-lbl">15일</div><div class="ev-dots"><div class="d d-2"></div><div class="d d-2"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-2">-7.5</div></div><div class="ev-row"><div class="ev-lbl">1개월</div><div class="ev-dots"><div class="d d-2"></div><div class="d d-2"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-2">-24.0</div></div><div class="ev-row"><div class="ev-lbl">3개월</div><div class="ev-dots"><div class="d d-1"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-1">-60.0</div></div><div class="ev-row"><div class="ev-lbl">6개월</div><div class="ev-dots"><div class="d d-1"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-1">-112.0</div></div></div>
           <div class="ev-legend"><div class="ev-leg"><div class="ev-leg-dot d-5"></div>매우우수</div><div class="ev-leg"><div class="ev-leg-dot d-4"></div>우수</div><div class="ev-leg"><div class="ev-leg-dot d-3"></div>보통</div><div class="ev-leg"><div class="ev-leg-dot d-2"></div>주의</div><div class="ev-leg"><div class="ev-leg-dot d-1"></div>위험</div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">📊 시장 분위기</div>
-          <div class="mood-row"><div class="mood-chip bear"><div class="ml">증시 분위기 · 전체 평균</div><div class="mv">bearish</div></div><div class="mood-chip warm"><div class="ml">수요예측 분위기</div><div class="mv">보통</div></div><div class="mood-chip bull"><div class="ml">업종 동향</div><div class="mv">긍정</div></div><div class="mood-chip"><div class="ml">최신 뉴스 요약</div><div class="mv" style="font-size:12px;font-weight:600;line-height:1.5">무인기·방산·우주발사체 확장 기대감 높으나 현재 적자 상태로 비교 방산기업 대비 수익 구조 열위가 핵심 리스크</div></div></div>
+          <div class="mood-row"><div class="mood-chip bear"><div class="ml">증시 분위기 · 전체 평균</div><div class="mv">bearish</div></div><div class="mood-chip warm"><div class="ml">수요예측 분위기</div><div class="mv">보통</div></div><div class="mood-chip neutral"><div class="ml">업종 동향</div><div class="mv">중립</div></div><div class="mood-chip"><div class="ml">최신 뉴스 요약</div><div class="mv" style="font-size:12px;font-weight:600;line-height:1.5">높은 부채비율·46.5% 유통물량·최대주주 측 적자사업 108억 인수 논란이 투자심리 발목, CMO·신약 R&amp;D는 중장기 모멘텀</div></div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">📋 종목 기본 정보</div>
-          <div class="info-grid"><div class="info-chip"><div class="il">거래소</div><div class="iv">코스닥</div></div><div class="info-chip"><div class="il">업종</div><div class="iv">기타 엔지니어링 서비스업</div></div><div class="info-chip"><div class="il">공모가 밴드</div><div class="iv">11,200 ~ 13,600원</div></div><div class="info-chip"><div class="il">유통주식수 비율</div><div class="iv">29.49%</div></div><div class="info-chip"><div class="il">장외거래가</div><div class="iv">N/A</div></div><div class="info-chip"><div class="il">최대주주 지분율</div><div class="iv">54.78%</div></div></div>
+          <div class="info-grid"><div class="info-chip"><div class="il">거래소</div><div class="iv">코스닥</div></div><div class="info-chip"><div class="il">업종</div><div class="iv">완제 의약품 제조업</div></div><div class="info-chip"><div class="il">공모가 밴드</div><div class="iv">11,000 ~ 14,500원</div></div><div class="info-chip"><div class="il">유통주식수 비율</div><div class="iv">46.53%</div></div><div class="info-chip"><div class="il">장외거래가</div><div class="iv">N/A</div></div><div class="info-chip"><div class="il">최대주주 지분율</div><div class="iv">52.98%</div></div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">✅ 투자 판단근거</div>
-          <div class="reasons"><div class="r-item pos">장외거래가 정보 없음 → 공모가 밴드 대비 프리미엄/디스카운트 판단 불가, 가중치 30%를 다른 지표로 분산 반영하되 불확실성 요인으로 작용</div><div class="r-item pos">직전 IPO 공모가 결정 수준 88.52%로 '보통' 구간(85~95%)에 해당, 시장 온도가 뜨겁지 않아 선별적 참여 원칙 적용; 직전 종가수익률 -10.2%는 상장 후 단기 차익실현 매물 압력이 강함을 시사</div><div class="r-item pos">리포트 품질 high·톤 positive이나 경쟁우위·성장성·리스크 항목 모두 '없음'으로 정량 근거 부재, 핵심 키워드 '성장·확대'는 미래 기대치에 불과해 정량-정성 일치도 낮음</div><div class="r-item pos">코스피 44% 급락·코스닥 600선 하락의 극심한 bearish 증시이나 IPO 공급 급감으로 소수 딜에 자금 집중 현상 존재 → 시초가 단기 스파이크 가능성은 있으나 이후 증시 하락 연동 리스크 높음; 기술특례 상장 평균 확약률 8.4%로 기관 확신도 낮음</div><div class="r-item pos">EV 비교 결과 미확약(18.0) &gt; 15일(7.5) &gt; 1개월 이후 전구간 마이너스 → 시초가 즉시 매도 전략이 수익 극대화; bearish 증시에서 확약 보유 기간이 길수록 주가 하락 리스크가 배율 이득을 압도</div></div>
+          <div class="reasons"><div class="r-item pos">장외거래가 정보 없음 → 공모가 적정성 독립 검증 불가, 보수적 판단 가중</div><div class="r-item pos">직전 IPO 공모가 결정 수준 88.52%(보통 구간), 직전 종가수익률 -12.51%로 상장 후 주가 유지력 취약한 시장 분위기 확인</div><div class="r-item pos">리포트 품질 high·톤 positive이나 성장성 항목 '없음', 밸류에이션 '언급없음'으로 정량 뒷받침 미흡 — 정성 긍정과 정량 공백 간 괴리 존재</div><div class="r-item pos">코스닥 11월 한 달 -10.7%, IPO 9개사 중 6곳 철회 — 전형적 bearish 국면으로 상장 후 수급 공백 위험 극대화, 46.5% 유통물량이 하락 가속기 역할 우려</div><div class="r-item pos">EV 비교 결과 미확약(+8.0)만 양수, 15일 이후 전 구간 음수 — 시초가 즉시 매도 단일 전략이 유일한 양의 기대값 경로</div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">⚠️ 위험요인</div>
-          <div class="risks"><div class="r-item neg">현재 적자 상태: 비교 방산기업 대비 수익 구조 열위로 밸류에이션 정당화 어려움, 양산 매출 전환 지연 시 주가 급락 가능</div><div class="r-item neg">코스피·코스닥 급락 bearish 장세: 상장 후 증시 연동 하락 압력 상존, 기술특례 종목 특성상 기관 확약률 낮아 상장 직후 매물 출회 집중 가능</div></div>
+          <div class="risks"><div class="r-item neg">상장 직전 최대주주 측 적자 사업 108억 인수 — 지배구조·이해충돌 리스크로 기관 심리 냉각 및 상장 후 매물 출회 가능성</div><div class="r-item neg">유통주식 비율 46.53% + bearish 증시 조합 → 상장 초기 수급 불균형으로 공모가 하회 가능성 상존, 확약 보유 시 손실 구간 진입 위험</div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">📄 리포트 분석</div>
           <div class="report-row"><div class="rep-chip"><div class="rl">리포트 품질</div><div class="rv">high</div></div><div class="rep-chip"><div class="rl">리포트 톤</div><div class="rv">positive</div></div><div class="rep-chip"><div class="rl">정량정성 일치도</div><div class="rv">낮음</div></div></div>
-          <div class="caution-box"><b>특별 주의사항:</b> 리포트 톤은 긍정적이나 경쟁우위·성장성·리스크 정량 근거가 모두 공란으로 정성-정량 괴리가 크며, 적자 기업·기술특례·bearish 증시 3중 악재 하에서 시초가 단기 스파이크(딜 가뭄 효과)를 노린 미확약 즉시 매도 외 확약 전략은 EV상 모두 불리 — 시초가 형성 직후 분할 매도로 리스크 최소화 필수</div>
+          <div class="caution-box"><b>특별 주의사항:</b> 리포트 톤은 긍정적이나 성장성·밸류에이션 근거 부재, 최대주주 논란 거래·높은 유통물량·IPO 한파 3중 악재가 겹쳐 확약 보유 시 공모가 하회 손실 현실화 가능 — 반드시 시초가에서 전량 매도하는 미확약 전략 고수, 시초가가 공모가 하단(11,000원) 이하 형성 시 즉시 손절 원칙 사전 설정 필수</div>
         </div>
       </div>
     </div>
-</div><div class="stk-panel" id="sp-card-enki" hidden>
-    <!-- ── 엔키화이트햇 ── -->
-    <div class="stock-card open" id="card-enki">
-      <div class="sc-header" onclick="toggleCard('card-enki')">
+</div><div class="stk-panel" id="sp-card-innovo" hidden>
+    <!-- ── 이노보테라퓨틱스 ── -->
+    <div class="stock-card open" id="card-innovo">
+      <div class="sc-header" onclick="toggleCard('card-innovo')">
         <div class="sc-header-left"><div>
-            <div class="sc-name">엔키화이트햇</div>
-            <div class="sc-meta">코스닥 · 상장 예정일 2026년 12월 · 분석 2026-11-20 10:09</div>
+            <div class="sc-name">이노보테라퓨틱스</div>
+            <div class="sc-meta">코스닥 · 상장 예정일 2026년 12월 · 분석 2026-11-27 16:14</div>
         </div></div>
         <div class="dec-pill pill-orange">미확약참여 <span class="sub">미확약</span></div>
         <div class="expand-btn">▾</div>
       </div>
-      <div class="sc-summary"><div class="s-chip">공모가 <b>13,000~16,500원</b></div><div class="s-chip">추천확약 <b>미확약</b></div><div class="s-chip">유통비율 <b>37.95%</b></div><div class="s-chip">최대주주 <b>38.91%</b></div><div class="s-chip">미확약 EV <b>+15.0</b></div></div>
+      <div class="sc-summary"><div class="s-chip">공모가 <b>20,000~24,000원</b></div><div class="s-chip">추천확약 <b>미확약</b></div><div class="s-chip">유통비율 <b>25.46%</b></div><div class="s-chip">최대주주 <b>36.54%</b></div><div class="s-chip">미확약 EV <b>+8.0</b></div></div>
       <div class="sc-detail">
         <div class="detail-section">
           <div class="lockup-banner">
             <div class="lb-top">🎯 확약 전략 (EV 기반)</div>
             <div class="lb-main">추천 확약 기간 · 미확약</div>
-            <div class="lb-sub">증시 bearish + 수요예측 분위기 보통(88.52%) + 기술특례 확약률 열위(8.4%) 조합에서 15일 확약 EV(18.0)가 미확약 EV(15.0)와 근접하나, 하락장 리스크로 15일 내 주가 훼손 가능성이 높아 미확약 즉시 매도가 안전</div>
+            <div class="lb-sub">증시 bearish + IPO 시장 혹한기(94% 공모가 하회) 환경에서 기술특례 바이오의 15일 후 주가 유지 가능성이 낮아 EV 역전 구간이 없으며, 미확약 EV(시초가 즉시 매도)가 모든 확약 기간 EV를 상회</div>
           </div>
         </div>
         <div class="detail-section">
           <div class="detail-title">확약 기간별 기대값 (EV)</div>
-          <div class="ev-rows"><div class="ev-row"><div class="ev-lbl best">⭐ 미확약</div><div class="ev-dots"><div class="d d-3"></div><div class="d d-3"></div><div class="d d-3"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-3">+15.0</div></div><div class="ev-row"><div class="ev-lbl">15일</div><div class="ev-dots"><div class="d d-3"></div><div class="d d-3"></div><div class="d d-3"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-3">+18.0</div></div><div class="ev-row"><div class="ev-lbl">1개월</div><div class="ev-dots"><div class="d d-3"></div><div class="d d-3"></div><div class="d d-3"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-3">+6.0</div></div><div class="ev-row"><div class="ev-lbl">3개월</div><div class="ev-dots"><div class="d d-2"></div><div class="d d-2"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-2">-24.0</div></div><div class="ev-row"><div class="ev-lbl">6개월</div><div class="ev-dots"><div class="d d-1"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-1">-72.0</div></div></div>
+          <div class="ev-rows"><div class="ev-row"><div class="ev-lbl best">⭐ 미확약</div><div class="ev-dots"><div class="d d-3"></div><div class="d d-3"></div><div class="d d-3"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-3">+8.0</div></div><div class="ev-row"><div class="ev-lbl">15일</div><div class="ev-dots"><div class="d d-2"></div><div class="d d-2"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-2">-7.5</div></div><div class="ev-row"><div class="ev-lbl">1개월</div><div class="ev-dots"><div class="d d-2"></div><div class="d d-2"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-2">-24.0</div></div><div class="ev-row"><div class="ev-lbl">3개월</div><div class="ev-dots"><div class="d d-1"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-1">-60.0</div></div><div class="ev-row"><div class="ev-lbl">6개월</div><div class="ev-dots"><div class="d d-1"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-1">-112.0</div></div></div>
           <div class="ev-legend"><div class="ev-leg"><div class="ev-leg-dot d-5"></div>매우우수</div><div class="ev-leg"><div class="ev-leg-dot d-4"></div>우수</div><div class="ev-leg"><div class="ev-leg-dot d-3"></div>보통</div><div class="ev-leg"><div class="ev-leg-dot d-2"></div>주의</div><div class="ev-leg"><div class="ev-leg-dot d-1"></div>위험</div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">📊 시장 분위기</div>
-          <div class="mood-row"><div class="mood-chip bear"><div class="ml">증시 분위기 · 전체 평균</div><div class="mv">bearish</div></div><div class="mood-chip warm"><div class="ml">수요예측 분위기</div><div class="mv">보통</div></div><div class="mood-chip bull"><div class="ml">업종 동향</div><div class="mv">긍정</div></div><div class="mood-chip"><div class="ml">최신 뉴스 요약</div><div class="mv" style="font-size:12px;font-weight:600;line-height:1.5">AI 기반 오펜시브 보안 수요 급증 + 매출 +78%·영업이익 +259% 고성장, 단 수요예측 흥행 여부가 핵심 변수</div></div></div>
+          <div class="mood-row"><div class="mood-chip bear"><div class="ml">증시 분위기 · 전체 평균</div><div class="mv">bearish</div></div><div class="mood-chip warm"><div class="ml">수요예측 분위기</div><div class="mv">보통</div></div><div class="mood-chip neutral"><div class="ml">업종 동향</div><div class="mv">중립</div></div><div class="mood-chip"><div class="ml">최신 뉴스 요약</div><div class="mv" style="font-size:12px;font-weight:600;line-height:1.5">AI 신약 플랫폼 '딥제마' 기반 대웅제약 6,625억 기술이전 계약 보유, 공모 440~528억 규모로 12월 상장 예정</div></div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">📋 종목 기본 정보</div>
-          <div class="info-grid"><div class="info-chip"><div class="il">거래소</div><div class="iv">코스닥</div></div><div class="info-chip"><div class="il">업종</div><div class="iv">응용 소프트웨어 개발 및 공급업</div></div><div class="info-chip"><div class="il">공모가 밴드</div><div class="iv">13,000 ~ 16,500원</div></div><div class="info-chip"><div class="il">유통주식수 비율</div><div class="iv">37.95%</div></div><div class="info-chip"><div class="il">장외거래가</div><div class="iv">N/A</div></div><div class="info-chip"><div class="il">최대주주 지분율</div><div class="iv">38.91%</div></div></div>
+          <div class="info-grid"><div class="info-chip"><div class="il">거래소</div><div class="iv">코스닥</div></div><div class="info-chip"><div class="il">업종</div><div class="iv">의학 및 약학 연구개발업</div></div><div class="info-chip"><div class="il">공모가 밴드</div><div class="iv">20,000 ~ 24,000원</div></div><div class="info-chip"><div class="il">유통주식수 비율</div><div class="iv">25.46%</div></div><div class="info-chip"><div class="il">장외거래가</div><div class="iv">N/A</div></div><div class="info-chip"><div class="il">최대주주 지분율</div><div class="iv">36.54%</div></div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">✅ 투자 판단근거</div>
-          <div class="reasons"><div class="r-item pos">장외거래가 정보 없음 → 가중치 30%를 다른 지표로 분산 재배분, 종목 고유 프리미엄/디스카운트 판단 불가로 보수적 기준 적용</div><div class="r-item pos">직전 IPO 공모가 결정 수준 88.52%(보통 구간 85~95%)·직전 종가수익률 -10.2%로 시장 온도 미지근, 상장 당일 강한 시초가 기대 어려움 → 시초가 +15% 수준으로 보수 추정</div><div class="r-item pos">리포트 품질 high·톤 positive, 성장·확대 키워드 및 AI 보안 경쟁력 부각은 긍정적이나 밸류에이션 언급 없음·성장성 항목 '없음' 표기로 정량 뒷받침 미흡</div><div class="r-item pos">코스피 고점 대비 44% 폭락·IPO 공급 반 토막 환경(bearish)에서 유통주식 37.95% 부담 + 기술특례 확약률 8.4%(일반상장 14.9% 대비 열위)로 상장 후 매도 압력 상존</div><div class="r-item pos">EV 비교: 미확약 15.0 vs 15일 18.0으로 15일이 소폭 우위이나, bearish 장세에서 15일 내 주가 하락 시 실현 수익률이 12% 이하로 떨어질 리스크가 크고 기술특례 디스카운트까지 감안하면 미확약 즉시 매도가 리스크 조정 후 최적</div></div>
+          <div class="reasons"><div class="r-item pos">장외거래가 정보 없음 — 시장 선행 수요 확인 불가, 가중치 30%를 다른 지표로 분산 반영하되 불확실성 가산</div><div class="r-item pos">직전 IPO 공모가 결정 수준 88.52%(보통 구간 85~95%)로 시장 온도 자체는 중립이나, 직전 종가수익률 -12.51%는 상장 후 단기 매물 압력이 강함을 시사 — 시초가 이후 급락 패턴 경계</div><div class="r-item pos">리포트 품질 high·톤 neutral, 독점적 AI 플랫폼·대형 기술이전 계약은 성장 스토리로 유효하나 '성장성 없음' 항목과 '리스크' 명시가 공존 — 밸류에이션 언급 부재로 공모가 적정성 검증 불가</div><div class="r-item pos">코스닥 11월 한 달 -10.7%, IPO 94% 공모가 하회, 이달 수요예측 9개사 중 6개 철회 — 전형적 IPO 혹한기로 기술특례 바이오 상장 후 주가 지지력 극히 취약</div><div class="r-item pos">EV 분석 결과 미확약(시초가 즉시 매도) EV +8.0이 유일한 양수 — 15일 이후 모든 확약 구간 EV 음수로 확약 베팅은 기대값 파괴, 미확약 참여 후 시초가 즉시 매도가 최적</div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">⚠️ 위험요인</div>
-          <div class="risks"><div class="r-item neg">코스피·코스닥 하반기 급락(고점 대비 -44%) 지속 시 상장 당일 시초가 자체가 공모가 하회할 가능성 — 기술특례 종목은 시장 냉각기에 특히 취약</div><div class="r-item neg">유통주식 37.95% + 기술특례 낮은 확약률(8.4%) 조합으로 상장 직후 매도 물량 집중 → 시초가 이후 급락 패턴 재현 리스크, 확약 보유 시 손실 구간 진입 가능</div></div>
+          <div class="risks"><div class="r-item neg">IPO 혹한기 직격: 2026년 코스닥 신규 상장 94% 공모가 하회, 이달 수요예측 6/9개사 철회 — 기관 수요 자체가 모이지 않아 공모가 하단 결정 또는 철회 가능성 존재</div><div class="r-item neg">기술특례 바이오 구조적 리스크: 기술특례 확약률 8.4%(일반상장 14.9% 대비 절반 수준), 매출 없는 R&amp;D 단계 기업으로 상장 후 기관 매물 출회 시 주가 급락 취약 — 공모자금 80% R&amp;D 투입 계획은 단기 수익 가시성 부재를 의미</div><div class="r-item neg">기술평가등급 A/BBB 혼재: 최상위 AA 미달로 기술력 시장 신뢰도 제한적, 주관사 1개로 기관 배분 네트워크 협소</div><div class="r-item neg">코스닥 추가 하락 리스크: 코스피 고점 대비 44% 급락 후 5,000선, 코스닥 655선 — 추가 하락 시 상장 당일 시초가조차 공모가 하회 가능성 배제 불가</div></div>
         </div>
         <div class="detail-section">
           <div class="detail-title">📄 리포트 분석</div>
-          <div class="report-row"><div class="rep-chip"><div class="rl">리포트 품질</div><div class="rv">high</div></div><div class="rep-chip"><div class="rl">리포트 톤</div><div class="rv">positive</div></div><div class="rep-chip"><div class="rl">정량정성 일치도</div><div class="rv">보통</div></div></div>
-          <div class="caution-box"><b>특별 주의사항:</b> 수요예측 결과(공모가 밴드 상단 초과 여부)를 반드시 확인 후 최종 청약 참여 결정 — 상단 초과 결정 시 미확약 유지, 하단 결정 시 불참으로 전환 검토; 장외거래가 부재로 시장 컨센서스 가격 확인 불가한 점을 감안해 포지션 크기를 평소 대비 70% 이하로 제한 권장</div>
-        </div>
-      </div>
-    </div>
-</div><div class="stk-panel" id="sp-card-kmf" hidden>
-    <!-- ── 케이엠에프 ── -->
-    <div class="stock-card open" id="card-kmf">
-      <div class="sc-header" onclick="toggleCard('card-kmf')">
-        <div class="sc-header-left"><div>
-            <div class="sc-name">케이엠에프</div>
-            <div class="sc-meta">코스닥 · 상장 예정일 2026년 11월 · 분석 2026-11-20 10:07</div>
-        </div></div>
-        <div class="dec-pill pill-green">확약참여 <span class="sub">15일</span></div>
-        <div class="expand-btn">▾</div>
-      </div>
-      <div class="sc-summary"><div class="s-chip">공모가 <b>15,000~17,800원</b></div><div class="s-chip">추천확약 <b>15일</b></div><div class="s-chip">유통비율 <b>38.31%</b></div><div class="s-chip">최대주주 <b>45.4%</b></div><div class="s-chip">15일 EV <b>+37.5</b></div></div>
-      <div class="sc-detail">
-        <div class="detail-section">
-          <div class="lockup-banner">
-            <div class="lb-top">🎯 확약 전략 (EV 기반)</div>
-            <div class="lb-main">추천 확약 기간 · 15일</div>
-            <div class="lb-sub">시초가 +25% 예상 기준 15일 EV=37.5로 전 구간 최고치이며, bearish 증시에서 1개월 이후 주가 하락 리스크가 배율 이득을 상쇄할 가능성이 높아 시장 표준인 15일 확약이 최적</div>
-          </div>
-        </div>
-        <div class="detail-section">
-          <div class="detail-title">확약 기간별 기대값 (EV)</div>
-          <div class="ev-rows"><div class="ev-row"><div class="ev-lbl">미확약</div><div class="ev-dots"><div class="d d-4"></div><div class="d d-4"></div><div class="d d-4"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-4">+25.0</div></div><div class="ev-row"><div class="ev-lbl best">⭐ 15일</div><div class="ev-dots"><div class="d d-4"></div><div class="d d-4"></div><div class="d d-4"></div><div class="d d-4"></div><div class="d d-e"></div></div><div class="ev-badge eb-4">+37.5</div></div><div class="ev-row"><div class="ev-lbl">1개월</div><div class="ev-dots"><div class="d d-4"></div><div class="d d-4"></div><div class="d d-4"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-4">+24.0</div></div><div class="ev-row"><div class="ev-lbl">3개월</div><div class="ev-dots"><div class="d d-2"></div><div class="d d-2"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-2">-15.0</div></div><div class="ev-row"><div class="ev-lbl">6개월</div><div class="ev-dots"><div class="d d-1"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div><div class="d d-e"></div></div><div class="ev-badge eb-1">-72.0</div></div></div>
-          <div class="ev-legend"><div class="ev-leg"><div class="ev-leg-dot d-5"></div>매우우수</div><div class="ev-leg"><div class="ev-leg-dot d-4"></div>우수</div><div class="ev-leg"><div class="ev-leg-dot d-3"></div>보통</div><div class="ev-leg"><div class="ev-leg-dot d-2"></div>주의</div><div class="ev-leg"><div class="ev-leg-dot d-1"></div>위험</div></div>
-        </div>
-        <div class="detail-section">
-          <div class="detail-title">📊 시장 분위기</div>
-          <div class="mood-row"><div class="mood-chip bear"><div class="ml">증시 분위기 · 전체 평균</div><div class="mv">bearish</div></div><div class="mood-chip warm"><div class="ml">수요예측 분위기</div><div class="mv">보통</div></div><div class="mood-chip bull"><div class="ml">업종 동향</div><div class="mv">긍정</div></div><div class="mood-chip"><div class="ml">최신 뉴스 요약</div><div class="mv" style="font-size:12px;font-weight:600;line-height:1.5">영업이익률 56%·GLP-1 웰니스 테마·롯데칠성·풀무원·농심 고객사 보유로 IPO 흥행 기대감 고조</div></div></div>
-        </div>
-        <div class="detail-section">
-          <div class="detail-title">📋 종목 기본 정보</div>
-          <div class="info-grid"><div class="info-chip"><div class="il">거래소</div><div class="iv">코스닥</div></div><div class="info-chip"><div class="il">업종</div><div class="iv">기타 식품 제조업</div></div><div class="info-chip"><div class="il">공모가 밴드</div><div class="iv">15,000 ~ 17,800원</div></div><div class="info-chip"><div class="il">유통주식수 비율</div><div class="iv">38.31%</div></div><div class="info-chip"><div class="il">장외거래가</div><div class="iv">N/A</div></div><div class="info-chip"><div class="il">최대주주 지분율</div><div class="iv">45.4%</div></div></div>
-        </div>
-        <div class="detail-section">
-          <div class="detail-title">✅ 투자 판단근거</div>
-          <div class="reasons"><div class="r-item pos">장외거래가 정보 없음 → 해당 가중치(30%)를 다른 지표로 분산 반영, 뉴스·리포트 기반 내재가치 추정에 집중</div><div class="r-item pos">직전 IPO 공모가 결정 수준 88.52%로 '보통' 구간(85~95%)에 해당, 시초가 급등보다는 안정적 상승 흐름 예상 → 선별적 참여·15일 확약 기본값 적용</div><div class="r-item pos">리포트 품질 high·톤 positive, 핵심 키워드 '성장·확대·진출' + 56% 영업이익률·제2공장 증설 계획으로 성장 스토리 명확, 단 경쟁우위·성장성 항목 미기재로 정성 신뢰도 일부 제한</div><div class="r-item pos">코스피 3Q 20%·코스닥 10% 하락의 bearish 증시 + IPO 공급 급감 속 소수 딜 자금 집중 '양극화 장세' → 케이엠에프처럼 테마·고마진 종목엔 자금 쏠림 가능, 중장기 보유는 증시 하락 리스크 직접 노출</div><div class="r-item pos">EV 비교 결과 15일(37.5) &gt; 미확약(25.0) &gt; 1개월(24.0) &gt; 3개월(-15.0) &gt; 6개월(-72.0) → 15일 확약이 배율·리스크 균형 최적, bearish 환경에서 1개월 이후 EV 급격히 악화</div></div>
-        </div>
-        <div class="detail-section">
-          <div class="detail-title">⚠️ 위험요인</div>
-          <div class="risks"><div class="r-item neg">코스피·코스닥 3Q 급락 지속 시 상장 당일 시초가 형성 자체가 예상보다 낮아질 수 있으며, 유통주식 비율 38.31%로 상장 초기 매도 물량 부담 존재</div><div class="r-item neg">장외거래가 정보 부재로 기관 사전 수요 온도 파악 불가, 리포트 내 경쟁우위·성장성 항목 미기재 및 '리스크' 명시로 밸류에이션 적정성 독립 검증 필요</div></div>
-        </div>
-        <div class="detail-section">
-          <div class="detail-title">📄 리포트 분석</div>
-          <div class="report-row"><div class="rep-chip"><div class="rl">리포트 품질</div><div class="rv">high</div></div><div class="rep-chip"><div class="rl">리포트 톤</div><div class="rv">positive</div></div><div class="rep-chip"><div class="rl">정량정성 일치도</div><div class="rv">보통</div></div></div>
-          <div class="caution-box"><b>특별 주의사항:</b> 56% 영업이익률·GLP-1 테마는 강력한 정성 포인트이나, bearish 증시·장외가 부재·경쟁우위 미기재로 정량 확신이 부족함. 수요예측 결과(공모가 밴드 상단 결정 여부)를 반드시 확인 후 최종 청약 규모를 조정하고, 상장 당일 시초가에서 15일 확약 물량 외 미확약 물량은 즉시 매도하는 분할 전략을 병행할 것</div>
+          <div class="report-row"><div class="rep-chip"><div class="rl">리포트 품질</div><div class="rv">high</div></div><div class="rep-chip"><div class="rl">리포트 톤</div><div class="rv">neutral</div></div><div class="rep-chip"><div class="rl">정량정성 일치도</div><div class="rv">보통</div></div></div>
+          <div class="caution-box"><b>특별 주의사항:</b> 시초가가 공모가 대비 +10% 이상 형성될 경우 즉시 전량 매도 원칙 고수 — 분위기에 휩쓸려 보유 연장 시 직전 IPO 종가수익률 -12.51% 패턴 재현 가능성 높음. 수요예측 결과 공모가 하단(2만원) 미만 결정 시 참여 자체를 재검토할 것</div>
         </div>
       </div>
     </div>
